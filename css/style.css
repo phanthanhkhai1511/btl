@@ -1,0 +1,163 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+    margin: 0;
+    font-family: Arial;
+}
+
+header {
+    background: #35b167;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.banner {
+    text-align: center;
+    padding: 60px;
+    background: #e8ffe8;
+}
+
+.hop-danhsach {
+    display: flex;
+    justify-content: center;
+}
+
+.hop {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 10px;
+    width: 150px;
+    text-align: center;
+}
+
+.baitap, .chiase {
+    border: 1px solid #ddd;
+    margin: 15px;
+    padding: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 10px;
+    margin-top: auto;
+}
+
+.logo a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.menu a:hover{
+    color: black;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    position: relative;
+    display: inline-block;  
+    padding: 5px 0;
+}
+
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: 0.3s;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+
+
+.baitap {
+    width: 100%;
+    border: 5px solid green;
+    margin: 10px 20px 20px 40px ;
+    padding: 20px ; 
+    box-sizing: border-box;
+}
+
+.cha  {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    
+}
+
+.tieude2 {
+    margin: 25px;
+}
+
+.hop a {
+    color: rgb(21, 2, 2);
+    text-decoration: none;
+    
+}
+
+.hop:hover{
+    background: green;
+    color: white;
+}
+
+
+.chuongtrinh {
+    margin: 5px;
+}
+
+.video {
+    margin: 5px;
+    width: 100%;
+    height: auto;
+   
+}
+
+.tuvan {
+    width: 100%;
+    height: auto;
+    background-color:#e8fff0;
+    padding:30px;
+    text-align: center;
+}
+
+.ong {
+    
+    display: flex;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.hoten {
+    padding: 8px;
+    margin: 5px;
+}
+
+.nutgui {
+    padding: 10px 20px;
+    background-color: rgb(3, 183, 3);
+    color: white;
+    border: none;
+    border-radius: 4px;
+
+}
+
+
+
